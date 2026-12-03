@@ -4,8 +4,8 @@ use anyhow::anyhow;
 use lazy_static::lazy_static;
 use std::collections::HashMap;
 use std::fs::File;
-use std::io::prelude::*;
 use std::io::BufReader;
+use std::io::prelude::*;
 
 pub type Solver = fn(&str) -> anyhow::Result<()>;
 
@@ -14,7 +14,7 @@ lazy_static! {
         let mut m: HashMap<u8, (Solver, Solver)> = HashMap::new();
         m.insert(1, (days::day1::part1, days::day1::part2));
         m.insert(2, (days::day2::part1, days::day2::part2));
-        // m.insert(3, (days::day3::part1, days::day3::part2));
+        m.insert(3, (days::day3::part1, days::day3::part2));
         // m.insert(4, (days::day4::part1, days::day4::part2));
         // m.insert(5, (days::day5::part1, days::day5::part2));
         // m.insert(6, (days::day6::part1, days::day6::part2));
