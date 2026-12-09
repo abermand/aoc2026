@@ -16,7 +16,7 @@ lazy_static! {
         m.insert(2, (days::day2::part1, days::day2::part2));
         m.insert(3, (days::day3::part1, days::day3::part2));
         m.insert(4, (days::day4::part1, days::day4::part2));
-        // m.insert(5, (days::day5::part1, days::day5::part2));
+        m.insert(5, (days::day5::part1, days::day5::part2));
         // m.insert(6, (days::day6::part1, days::day6::part2));
         // m.insert(7, (days::day7::part1, days::day7::part2));
         // m.insert(8, (days::day8::part1, days::day8::part2));
